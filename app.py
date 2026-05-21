@@ -66,9 +66,11 @@ interface = gr.Interface(
     fn=predict,
     inputs=gr.Image(type="pil", label="📤 Upload Image"),
     outputs=gr.Image(type="pil", label="🎯 Detection Result"),
-    title="🪖 Helmet Detection with YOLO",
+    title="🪖 Helmet Detection Major Project - SRIT JBP",
     description=f"""
     **Currently using: {model_name}**
+
+    This project is prepared by **Manish Kumar** for the **SRIT JBP Major Project**.
 
     Upload an image to detect helmets and safety equipment. The AI will identify:
     - ✅ People wearing helmets (accept-Helmet-)
@@ -80,6 +82,15 @@ interface = gr.Interface(
     ### 📊 About This Model
     This app uses YOLOv8/YOLOv11 for real-time helmet detection in construction and workplace safety scenarios.
 
+    ### 👨‍💻 Project Information
+    - Student: Manish Kumar
+    - Institute: SRIT JBP
+    - Email: maniskkumar827@gmail.com
+    - GitHub: https://github.com/Manish628
+    - Demo: https://huggingface.co/spaces/manishkumar987/Helmet-License-Plate-Detection
+    - LinkedIn: https://www.linkedin.com/in/ManishKumar6287103216
+    - Instagram: https://www.instagram.com/in/manishkushwaha987
+
     **Tips for best results:**
     - Use clear, well-lit images
     - Ensure people are visible in the frame
@@ -87,14 +98,10 @@ interface = gr.Interface(
 
     **Performance:** Running on CPU (free tier), so inference takes ~30 seconds per image.
 
-    ### ⭐ Advanced Version Available!
-    Check out the **[Helmet + License Plate Detection](https://huggingface.co/spaces/Abs6187/Helmet-License-Plate-Detection)** -
-    an upgraded version that detects BOTH helmets AND license plates!
-
     ### 🚀 While you wait...
     - Try the example images below
     - Read about YOLO object detection: [Ultralytics Docs](https://docs.ultralytics.com)
-    - Star the repo if you find this useful!
+    - Review the project details for the SRIT JBP submission
     """,
     examples=get_example_images(),
     cache_examples=False,  # Disable caching to speed up startup and reduce storage
